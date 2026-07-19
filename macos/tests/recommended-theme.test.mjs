@@ -15,4 +15,11 @@ assert.match(css, /aside\.app-shell-left-panel :is\(button, a\) svg[\s\S]*var\(-
 assert.match(css, /\[aria-current="page"\][\s\S]*var\(--ds-highlight-rgb/);
 assert.match(css, /main\.main-surface :is\(h1, h2, a\)[\s\S]*var\(--ds-accent/);
 
+// Codex 原生图示容器带有 justify-start；圆环改成 Grid 后必须同时把
+// Grid 轨道置中，否则 21px SVG 会在 38px 圆环内固定向左偏移 7.5px。
+assert.match(
+  css,
+  /button > span:first-child > span:first-child[\s\S]*place-content: center !important;/,
+);
+
 console.log("PASS: 推荐配置已覆盖首页文案与任务页三组主题色。");

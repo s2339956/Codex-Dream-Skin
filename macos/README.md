@@ -74,12 +74,19 @@ CDP is powerful and unauthenticated on loopback. Prefer Restore when you are don
 
 ## Bundled presets
 
-全新安装会把三套实测预设写入主题库：**Gothic Void Crusade**、
-**桥本有菜 / Arina Hashimoto** 与 **無職轉生｜黃昏旅途**。
+全新安装会把四套实测预设写入主题库：**Gothic Void Crusade**、
+**桥本有菜 / Arina Hashimoto**、**無職轉生｜黃昏旅途**与日文版
+**無職転生｜黄昏の旅路**。
 没有现有主题时仍以 Gothic Void Crusade 为默认；切换到「無職轉生｜黃昏旅途」：
 
 ```bash
 ~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh --id preset-mushoku-tensei-dusk
+```
+
+切换到日文版：
+
+```bash
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh --id preset-mushoku-tensei-dusk-ja
 ```
 
 The user-provided source PNG is `1672 × 941`. Its pack contains a standardized

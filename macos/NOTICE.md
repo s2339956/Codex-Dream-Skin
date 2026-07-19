@@ -34,7 +34,8 @@ They are included at the maintainer's direction as a local theme preset, source 
 以下個人非商業二次創作素材排除于 MIT 软件许可之外：
 
 - `presets/preset-mushoku-tensei-dusk/background.jpg`
-- `../docs/images/presets/mushoku-tensei-dusk-showcase.jpg`
+- `presets/preset-mushoku-tensei-dusk-ja/background.jpg`
+- `../docs/images/presets/mushoku-tensei-dusk-showcase.png`
 
 这些文件不代表 OpenAI、Codex 或原作品权利人的官方视觉、认可或授权。
 角色、作品名称及相关权利归原权利人所有；仓库维护者不对这些素材授予商业使用、

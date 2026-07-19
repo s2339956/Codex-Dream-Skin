@@ -168,5 +168,8 @@ cleanup_verify_output
 mark_state_active || fail "Could not commit the verified active skin state."
 write_operation_state success "皮肤已应用" "$OPERATION_TOKEN" \
   || fail "Could not publish the completed apply state."
+# 主動通知同一個 Renderer，避免監看器連線期間錯過完成事件而讓遮罩等到逾時。
+finish_client_operation "$PORT" success "皮肤已应用" "$OPERATION_TOKEN" \
+  1500 >/dev/null 2>&1 || true
 OPERATION_FINISHED="true"
 printf 'ChatGPT Dream Skin %s is active on loopback port %s.\n' "$SKIN_VERSION" "$PORT"

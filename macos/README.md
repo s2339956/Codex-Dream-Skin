@@ -74,12 +74,12 @@ CDP is powerful and unauthenticated on loopback. Prefer Restore when you are don
 
 ## Bundled presets
 
-A fresh install seeds two tested presets into your theme library:
-**Gothic Void Crusade** and **桥本有菜 / Arina Hashimoto**. Gothic Void Crusade
-is the default when no active theme exists. Switch to Arina Hashimoto with:
+全新安装会把三套实测预设写入主题库：**Gothic Void Crusade**、
+**桥本有菜 / Arina Hashimoto** 与 **無職轉生｜黃昏旅途**。
+没有现有主题时仍以 Gothic Void Crusade 为默认；切换到「無職轉生｜黃昏旅途」：
 
 ```bash
-~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh --id preset-arina-hashimoto
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh --id preset-mushoku-tensei-dusk
 ```
 
 The user-provided source PNG is `1672 × 941`. Its pack contains a standardized

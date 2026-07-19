@@ -758,7 +758,9 @@ html.codex-dream-skin:is([data-dream-art-safe="center"], [data-dream-art-safe-ar
   width: 38px;
   height: 38px;
   display: grid !important;
-  place-items: center;
+  place-items: center !important;
+  /* 原生容器带有 justify-start；连 Grid 轨道一起置中，避免 SVG 向左偏 7.5px。 */
+  place-content: center !important;
   margin: 0 auto;
   border: 1px solid rgb(var(--ds-accent-rgb) / .24);
   border-radius: 50%;

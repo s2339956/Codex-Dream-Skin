@@ -46,10 +46,10 @@
 ### 無職轉生｜黃昏旅途
 
 这套个人非商业二次创作主题使用真实 Codex 首页注入效果，搭配魔法蓝、夕阳珊瑚红与精灵绿三组强调色。
-展示图仅保留主画面，已排除侧栏、项目名称、任务记录、账号名称及输入内容。
+展示图采用真实 Codex 首页完整窗口；画面未选择任何项目，也没有项目名称、任务内容或输入内容。
 
 <p align="center">
-  <img src="docs/images/presets/mushoku-tensei-dusk-showcase.jpg" alt="無職轉生黃昏旅途主题实机效果" width="900"><br>
+  <img src="docs/images/presets/mushoku-tensei-dusk-showcase.png" alt="無職轉生黃昏旅途主题实机效果" width="900"><br>
   <sub>真实 Codex 首页注入效果 · 无个人项目内容</sub>
 </p>
 
@@ -60,6 +60,13 @@ cd macos
 ./scripts/install-dream-skin-macos.sh --no-launch
 ~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
   --id preset-mushoku-tensei-dusk
+```
+
+日文版使用相同背景与配色，并改用完整日文文案：
+
+```bash
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
+  --id preset-mushoku-tensei-dusk-ja
 ```
 
 主题参数：

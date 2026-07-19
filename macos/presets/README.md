@@ -8,7 +8,8 @@
 
 当前内置 `preset-gothic-void-crusade/`（Gothic Void Crusade）、
 `preset-arina-hashimoto/`（桥本有菜 / Arina Hashimoto）与
-`preset-mushoku-tensei-dusk/`（無職轉生｜黃昏旅途）三套实机验证主题。
+`preset-mushoku-tensei-dusk/`（無職轉生｜黃昏旅途）、
+`preset-mushoku-tensei-dusk-ja/`（無職転生｜黄昏の旅路）四套实机验证主题。
 前者是社区作者提供的原创哥特科幻背景；后者使用一张
 `2560 × 1440`（16:9）纯背景：左侧低信息留白承载 Codex 原生标题，人物和花卉主视觉集中在右侧。浅色与暗色截图均来自真实 Codex 注入，不是 AI 绘制的整窗 UI。
 
@@ -36,6 +37,14 @@
 ```bash
 ~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
   --id preset-mushoku-tensei-dusk
+```
+
+日文版采用相同背景、构图与配色，文案独立存放在可直接播种和切换的
+`theme.json` 内：
+
+```bash
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
+  --id preset-mushoku-tensei-dusk-ja
 ```
 
 背景图与展示图不属于 MIT 软件许可；角色、作品名称及相关权利归原权利人所有。

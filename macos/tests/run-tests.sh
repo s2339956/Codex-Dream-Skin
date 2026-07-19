@@ -199,10 +199,12 @@ fi
   [ -f "$themes/preset-arina-hashimoto/background.jpg" ] || exit 1
   [ -f "$themes/preset-mushoku-tensei-dusk/theme.json" ] || exit 1
   [ -f "$themes/preset-mushoku-tensei-dusk/background.jpg" ] || exit 1
+  [ -f "$themes/preset-mushoku-tensei-dusk-ja/theme.json" ] || exit 1
+  [ -f "$themes/preset-mushoku-tensei-dusk-ja/background.jpg" ] || exit 1
   [ -f "$themes/custom-keepme/theme.json" ] || exit 1
   for id in $retired; do [ ! -e "$themes/$id" ] || exit 1; done
   seeded="$(/usr/bin/find "$themes" -maxdepth 1 -type d -name "preset-*" | /usr/bin/wc -l | /usr/bin/tr -d " ")"
-  [ "$seeded" -eq 3 ] || exit 1
+  [ "$seeded" -eq 4 ] || exit 1
 ' _ "$ROOT"
 
 run_signed_runtime_switch_test() {

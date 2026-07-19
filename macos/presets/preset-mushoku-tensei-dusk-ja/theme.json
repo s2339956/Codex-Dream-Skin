@@ -10,6 +10,7 @@
   "quote": "すべての出会いは、転生の旅路の一部。",
   "image": "background.jpg",
   "appearance": "auto",
+  "sidebarMode": "glass",
   "art": {
     "focusX": 0.74,
     "focusY": 0.45,

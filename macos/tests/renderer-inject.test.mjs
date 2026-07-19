@@ -19,6 +19,21 @@ assert.doesNotMatch(
   /main\.main-surface:not\(\.dream-skin-home-shell\)\s*>\s*\*\s*\{[^}]*\bposition\s*:/,
   "Task-route child layering must not overwrite the native header position.",
 );
+assert.match(
+  css,
+  /data-dream-sidebar="glass"\][\s\S]{0,120}aside\.app-shell-left-panel\s*\{[\s\S]{0,400}backdrop-filter:\s*blur\(18px\) saturate\(112%\) !important;/,
+  "Glass sidebar mode must keep the wallpaper visible behind a blurred panel.",
+);
+assert.match(
+  css,
+  /data-dream-art-wide="true"\]:not\(\[data-dream-sidebar="glass"\]\):has\(main\.main-surface\.dream-skin-home-shell\)/,
+  "The wide-home sidebar rule must yield to glass mode.",
+);
+assert.match(
+  css,
+  /data-dream-art-wide="true"\]:not\(\[data-dream-sidebar="glass"\]\):has\(main\.main-surface:not\(\.dream-skin-home-shell\)\)/,
+  "The wide-task sidebar rule must yield to glass mode.",
+);
 
 assert.doesNotMatch(
   css,
@@ -357,6 +372,7 @@ const defaults = createFixture({
 const defaultResult = vm.runInNewContext(defaults.payload, defaults.context);
 assert.equal(defaultResult.installed, true);
 assert.equal(defaults.attributes.get("data-dream-shell"), "light");
+assert.equal(defaults.attributes.get("data-dream-sidebar"), "native");
 assert.equal(defaults.attributes.get("data-dream-art-safe-area"), "center");
 assert.equal(defaults.attributes.get("data-dream-art-task-mode"), "ambient");
 assert.equal(defaults.attributes.get("data-dream-art-ready"), "false");
@@ -365,6 +381,17 @@ const defaultMetrics = defaults.window.__CODEX_DREAM_SKIN_STATE__.metrics;
 assert.equal(defaultMetrics.rootPasses, 1);
 assert.equal(defaultMetrics.routePasses, 1);
 assert.equal(defaultMetrics.layoutReads, 1);
+
+const glassSidebar = createFixture({
+  id: "glass-sidebar-contract",
+  sidebarMode: "glass",
+  appearance: "auto",
+  art: { safeArea: "auto", taskMode: "auto" },
+});
+vm.runInNewContext(glassSidebar.payload, glassSidebar.context);
+assert.equal(glassSidebar.attributes.get("data-dream-sidebar"), "glass");
+assert.equal(glassSidebar.window.__CODEX_DREAM_SKIN_STATE__.cleanup(), true);
+assert.equal(glassSidebar.attributes.has("data-dream-sidebar"), false);
 for (let index = 0; index < 50; index += 1) defaults.observers[0].callback([]);
 assert.equal(defaults.timers.size, 1, "Mutation bursts should coalesce into one scheduled ensure.");
 defaults.flushTimers(64);

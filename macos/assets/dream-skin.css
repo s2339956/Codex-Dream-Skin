@@ -326,7 +326,7 @@ html.codex-dream-skin:is([data-dream-task-mode="ambient"], [data-dream-art-task-
   background-attachment: fixed !important;
 }
 
-html.codex-dream-skin:is([data-dream-task-mode="ambient"], [data-dream-art-task-mode="ambient"], [data-dream-task-mode="banner"], [data-dream-art-task-mode="banner"])[data-dream-art-wide="true"]:has(main.main-surface:not(.dream-skin-home-shell))
+html.codex-dream-skin:is([data-dream-task-mode="ambient"], [data-dream-art-task-mode="ambient"], [data-dream-task-mode="banner"], [data-dream-art-task-mode="banner"])[data-dream-art-wide="true"]:not([data-dream-sidebar="glass"]):has(main.main-surface:not(.dream-skin-home-shell))
   aside.app-shell-left-panel {
   background: linear-gradient(90deg,
     var(--ds-task-immersive-sidebar),
@@ -799,7 +799,7 @@ html.codex-dream-skin[data-dream-art-wide="true"]:has(main.main-surface.dream-sk
   background-attachment: fixed !important;
 }
 
-html.codex-dream-skin[data-dream-art-wide="true"]:has(main.main-surface.dream-skin-home-shell)
+html.codex-dream-skin[data-dream-art-wide="true"]:not([data-dream-sidebar="glass"]):has(main.main-surface.dream-skin-home-shell)
   aside.app-shell-left-panel {
   background: linear-gradient(90deg,
     var(--ds-immersive-sidebar),
@@ -1065,6 +1065,23 @@ html.codex-dream-skin button[class~="bg-token-foreground"] {
 
 html.codex-dream-skin article,
 html.codex-dream-skin [data-message-author-role] { border-radius: 16px; }
+
+/* 玻璃侧边栏只改变视觉，不接管 Codex 原生的宽度、收合或拖曳状态。 */
+html.codex-dream-skin[data-dream-sidebar="glass"] aside.app-shell-left-panel {
+  background: linear-gradient(180deg,
+    rgb(var(--ds-panel-rgb) / .58),
+    rgb(var(--ds-bg-rgb) / .42)) !important;
+  border: 0 !important;
+  border-right: 1px solid rgb(var(--ds-muted-rgb) / .20) !important;
+  border-radius: 0 !important;
+  box-shadow: 10px 0 30px rgb(var(--ds-bg-rgb) / .16) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(112%) !important;
+  backdrop-filter: blur(18px) saturate(112%) !important;
+}
+
+html.codex-dream-skin[data-dream-sidebar="glass"] aside.app-shell-left-panel::after {
+  background: transparent !important;
+}
 
 @media (max-width: 1120px) {
   .dream-skin-status { display: none !important; }

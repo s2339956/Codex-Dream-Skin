@@ -487,6 +487,7 @@ async function loadTheme(themeDir) {
     "highlight", "text", "muted", "line",
   ];
   const appearance = choice(raw.appearance, "appearance", ["auto", "light", "dark"]);
+  const sidebarMode = choice(raw.sidebarMode, "sidebarMode", ["native", "glass"]);
   if (raw.art !== undefined && (!raw.art || typeof raw.art !== "object" || Array.isArray(raw.art))) {
     throw new Error(`${configPath} has an invalid art field`);
   }
@@ -524,6 +525,7 @@ async function loadTheme(themeDir) {
     },
   };
   if (appearance !== undefined) theme.appearance = appearance;
+  if (sidebarMode !== undefined) theme.sidebarMode = sidebarMode;
   if (Object.values(art).some((value) => value !== undefined)) {
     theme.art = Object.fromEntries(Object.entries(art).filter(([, value]) => value !== undefined));
   }

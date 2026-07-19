@@ -10,6 +10,7 @@
   "quote": "每一次相遇，都是重生旅途的一部分。",
   "image": "background.jpg",
   "appearance": "auto",
+  "sidebarMode": "glass",
   "art": {
     "focusX": 0.74,
     "focusY": 0.45,

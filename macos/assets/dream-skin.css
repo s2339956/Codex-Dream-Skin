@@ -220,8 +220,8 @@ html.codex-dream-skin aside.app-shell-left-panel [class*="text-token-input-place
   color: rgb(var(--ds-muted-rgb) / .92) !important;
 }
 
-html.codex-dream-skin aside.app-shell-left-panel svg {
-  color: rgb(var(--ds-muted-rgb) / .96) !important;
+html.codex-dream-skin aside.app-shell-left-panel :is(button, a) svg {
+  color: rgb(var(--ds-secondary-rgb) / .90) !important;
 }
 
 html.codex-dream-skin aside.app-shell-left-panel button:hover,
@@ -253,14 +253,28 @@ html.codex-dream-skin aside.app-shell-left-panel button[aria-label^="切换模�
 
 html.codex-dream-skin aside.app-shell-left-panel [class~="bg-token-list-hover-background"],
 html.codex-dream-skin aside.app-shell-left-panel [aria-current="page"] {
-  background: rgb(var(--ds-accent-rgb) / .12) !important;
-  border: 1px solid rgb(var(--ds-accent-rgb) / .22) !important;
+  background: rgb(var(--ds-highlight-rgb) / .12) !important;
+  border: 1px solid rgb(var(--ds-highlight-rgb) / .30) !important;
   box-shadow: 0 4px 16px rgb(var(--ds-bg-rgb) / .12) !important;
   color: var(--ds-text) !important;
 }
 
 html.codex-dream-skin aside.app-shell-left-panel [aria-current="page"] svg {
+  color: var(--ds-highlight) !important;
+}
+
+/* 推荐配置：正文保持高对比，只让标题与链接使用主强调色。 */
+html.codex-dream-skin main.main-surface :is(h1, h2, a) {
   color: var(--ds-accent) !important;
+  text-decoration-color: rgb(var(--ds-accent-rgb) / .58) !important;
+}
+
+html.codex-dream-skin main.main-surface [class~="text-token-text-secondary"] {
+  color: rgb(var(--ds-secondary-rgb) / .84) !important;
+}
+
+html.codex-dream-skin :focus-visible {
+  outline-color: rgb(var(--ds-highlight-rgb) / .82) !important;
 }
 
 html.codex-dream-skin main.main-surface {
@@ -660,11 +674,17 @@ html.codex-dream-skin:is([data-dream-art-safe="center"], [data-dream-art-safe-ar
 }
 
 .dream-skin-home [data-feature="game-source"]::before {
-  content: none;
+  content: var(--dream-skin-name, "Codex Dream Skin");
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ds-accent);
+  font-size: .68em;
+  font-weight: 800;
+  letter-spacing: .02em;
 }
 
 .dream-skin-home [data-feature="game-source"]::after {
-  content: var(--dream-skin-tagline, "把喜欢的画面变成可交互的 Codex 工作台。");
+  content: var(--dream-skin-tagline, "把喜欢的画面变成可交互的 Codex 工作台。") "\A" var(--dream-skin-quote, "MAKE SOMETHING WONDERFUL");
   display: block;
   margin-top: 13px;
   color: rgb(var(--ds-text-rgb) / .76);
@@ -672,6 +692,7 @@ html.codex-dream-skin:is([data-dream-art-safe="center"], [data-dream-art-safe-ar
   line-height: 1.5;
   font-weight: 500;
   letter-spacing: 0;
+  white-space: pre-line;
 }
 
 .dream-skin-home [data-feature="game-source"] button {

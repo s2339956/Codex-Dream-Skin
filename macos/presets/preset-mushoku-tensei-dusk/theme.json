@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "preset-mushoku-tensei-dusk",
+  "name": "無職轉生｜黃昏旅途",
+  "brandSubtitle": "CODEX DREAM SKIN",
+  "tagline": "於魔法、冒險與羈絆之中，走向嶄新的世界。",
+  "projectPrefix": "選擇專案 · ",
+  "projectLabel": "◉  選擇專案",
+  "statusText": "DREAM SKIN ONLINE",
+  "quote": "每一次相遇，都是重生旅途的一部分。",
+  "image": "background.jpg",
+  "appearance": "auto",
+  "art": {
+    "focusX": 0.74,
+    "focusY": 0.45,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#111318",
+    "panel": "#191c22",
+    "panelAlt": "#20242b",
+    "accent": "#5c7fd9",
+    "accentAlt": "#7e9ae6",
+    "secondary": "#d97955",
+    "highlight": "#8fcb8a",
+    "text": "#eeeded",
+    "muted": "#b2afae",
+    "line": "rgba(92, 127, 217, .32)"
+  },
+  "promoTitle": "Codex Dream Skin",
+  "promoSub": "無職轉生｜黃昏旅途",
+  "promoUrl": "https://github.com/s2339956/Codex-Dream-Skin"
+}

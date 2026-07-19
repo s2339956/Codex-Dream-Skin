@@ -29,6 +29,17 @@ The following user/maintainer-supplied files are excluded from the MIT software 
 
 They are included at the maintainer's direction as a local theme preset, source archive, and real runtime previews. They are not official OpenAI/Codex artwork. The preset name is a maintainer label and does not imply the named person's participation, approval, or endorsement. Their inclusion does not certify or grant third-party likeness, model-output, or redistribution rights. Downstream redistribution and commercial use require an independent rights review; the two runtime screenshots are documentation previews and must never be imported as wallpapers.
 
+## 「無職轉生｜黃昏旅途」主題素材
+
+以下個人非商業二次創作素材排除于 MIT 软件许可之外：
+
+- `presets/preset-mushoku-tensei-dusk/background.jpg`
+- `../docs/images/presets/mushoku-tensei-dusk-showcase.jpg`
+
+这些文件不代表 OpenAI、Codex 或原作品权利人的官方视觉、认可或授权。
+角色、作品名称及相关权利归原权利人所有；仓库维护者不对这些素材授予商业使用、
+再授权或第三方知识产权许可。展示图只用于呈现真实注入效果，不得当作主题背景导入。
+
 ## Runtime
 
 This project does not redistribute Node.js. At runtime it validates and uses the Node.js executable already signed and bundled inside the user's official Codex desktop application.

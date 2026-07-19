@@ -6,8 +6,9 @@
 
 ## 内置实测预设
 
-当前内置 `preset-gothic-void-crusade/`（Gothic Void Crusade）与
-`preset-arina-hashimoto/`（桥本有菜 / Arina Hashimoto）两套实机验证主题。
+当前内置 `preset-gothic-void-crusade/`（Gothic Void Crusade）、
+`preset-arina-hashimoto/`（桥本有菜 / Arina Hashimoto）与
+`preset-mushoku-tensei-dusk/`（無職轉生｜黃昏旅途）三套实机验证主题。
 前者是社区作者提供的原创哥特科幻背景；后者使用一张
 `2560 × 1440`（16:9）纯背景：左侧低信息留白承载 Codex 原生标题，人物和花卉主视觉集中在右侧。浅色与暗色截图均来自真实 Codex 注入，不是 AI 绘制的整窗 UI。
 
@@ -25,6 +26,21 @@
 ~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
   --id preset-arina-hashimoto
 ```
+
+### 無職轉生｜黃昏旅途
+
+这套个人非商业二次创作主题使用 `3200 × 1801` JPEG 背景，人物集中于右侧，
+左侧留给 Codex 原生内容。展示图仅截取 Codex 主画面，不包含项目名称、任务记录、
+账号名称或输入内容。安装后可直接切换：
+
+```bash
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
+  --id preset-mushoku-tensei-dusk
+```
+
+背景图与展示图不属于 MIT 软件许可；角色、作品名称及相关权利归原权利人所有。
+本主题与 OpenAI、Codex 及原作品权利人均无官方关联或授权关系，禁止将仓库内容解释为商业授权。
+这是个人 Fork 的自用展示例外，不作为提交至上游仓库的预设候选。
 
 ## 一套预设的结构
 

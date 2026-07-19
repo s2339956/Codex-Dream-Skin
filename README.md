@@ -43,6 +43,38 @@
 
 ## 实测精选预设
 
+### 無職轉生｜黃昏旅途
+
+这套个人非商业二次创作主题使用真实 Codex 首页注入效果，搭配魔法蓝、夕阳珊瑚红与精灵绿三组强调色。
+展示图仅保留主画面，已排除侧栏、项目名称、任务记录、账号名称及输入内容。
+
+<p align="center">
+  <img src="docs/images/presets/mushoku-tensei-dusk-showcase.jpg" alt="無職轉生黃昏旅途主题实机效果" width="900"><br>
+  <sub>真实 Codex 首页注入效果 · 无个人项目内容</sub>
+</p>
+
+从本仓库安装并切换（macOS）：
+
+```bash
+cd macos
+./scripts/install-dream-skin-macos.sh --no-launch
+~/.codex/codex-dream-skin-studio/scripts/switch-theme-macos.sh \
+  --id preset-mushoku-tensei-dusk
+```
+
+主题参数：
+
+```text
+名称：無職轉生｜黃昏旅途
+副标：於魔法、冒險與羈絆之中，走向嶄新的世界。
+装饰文字：每一次相遇，都是重生旅途的一部分。
+主要强调色：#5C7FD9
+次要颜色：#D97955
+高亮颜色：#8FCB8A
+```
+
+> 背景图与展示图不属于 MIT 软件许可，仅作为个人非商业二次创作展示。角色、作品名称及相关权利归原权利人所有；本主题与 OpenAI、Codex 及原作品权利人均无官方关联或授权关系。
+
 ### Gothic Void Crusade / 哥特虚空远征
 
 **特别感谢 [@seansong-ideogram](https://github.com/seansong-ideogram) 为社区设计并贡献这套精美、极具氛围感的原创哥特科幻作品。** 它是当前实测精选的第一套预设，也是 macOS 全新安装时默认启用的主题。
